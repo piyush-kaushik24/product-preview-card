@@ -30,7 +30,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [GitHub](https://github.com/piyush-kaushik24/product-preview-card)
-- Live Site URL: [Product preview card component]()
+- Live Site URL: [Product preview card component](https://piyush-kaushik24.github.io/product-preview-card/)
 
 ## My process
 
