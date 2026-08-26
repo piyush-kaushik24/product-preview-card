@@ -119,7 +119,7 @@ body {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
 
-    width: min(90%, 48rem);
+    width: min(90%, 44rem);
 
     padding-block-end: 0;
 
@@ -139,6 +139,5 @@ body {
   .product-content h1,
   .product-content p {
     padding-block-start: 0;
-    /* padding-block-end: clamp(1rem, 4vh, 4rem); */
   }
 }
