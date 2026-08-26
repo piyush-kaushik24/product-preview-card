@@ -55,5 +55,5 @@ Users should be able to:
 
 ## Author
 
-- Website - [GitHub](https://github.com/piyush-kaushik24)
+- GitHub - [@piyush-kaushik24](https://github.com/piyush-kaushik24)
 - Frontend Mentor - [@piyush-kaushik24](https://www.frontendmentor.io/profile/piyush-kaushik24)
